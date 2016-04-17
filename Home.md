@@ -1,7 +1,10 @@
-Welcome to the lorem-ipsum wiki!
-wikiは日本語で記述することが可能です。
+# Project Templates
 
-# 目的
+## Directories
 
-知ったことをメモ代わりに残します。
-ブログなどよりもフォーマットが簡単で、ソースが簡易に記述できるためです。
+<pre>
+project-templates
+  |
+  +--  C : for C
+  +-- Java : for Java
+</pre>
